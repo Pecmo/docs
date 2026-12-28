@@ -3,7 +3,6 @@ title: 'Crear tu primera cuenta de correo en cPanel'
 slug: crear-cuenta-correo
 published: true
 visible: true
-template: docs
 date: '2025-01-15'
 # Ajusta la fecha de publicación a la real al momento de publicar
 
