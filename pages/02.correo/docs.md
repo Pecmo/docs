@@ -6,8 +6,6 @@ metadata:
   description: 'Guías para crear y configurar tus cuentas de correo en el hosting.'
 ---
 
-# Correo
-
 Todo lo que necesitas para crear tus cuentas de correo y configurarlas en el webmail, la computadora y el celular.
 
 - [Crear tu primera cuenta de correo en cPanel](crear-cuenta-correo)
