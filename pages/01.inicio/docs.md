@@ -11,14 +11,6 @@ metadata:
 
 Guías paso a paso para tu hosting: correo, archivos, dominios y seguridad.
 
-[CONFIRMAR: si Learn2 ya te muestra buscador en la barra lateral, borra este bloque; si no, descoméntalo y ajusta la ruta]
-<!--
-<form class="kb-search" action="/buscar" method="get">
-  <input type="search" name="q" placeholder="Escribe tu duda: crear correo, subir archivos, SSL..." required>
-  <button type="submit">Buscar</button>
-</form>
--->
-
 ## Elige un tema
 
 <div class="kb-grid">
@@ -73,10 +65,7 @@ Escríbenos y te ayudamos. [Ir a soporte](/contacto)
 .kb-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
 .kb-card { border: 1px solid rgba(0,0,0,.12); border-radius: 10px; padding: 1rem 1.25rem; }
 .kb-card h3 { margin-top: 0; font-size: 1.15rem; }
-.kb-search { display: flex; gap: .5rem; margin: 1rem 0 2rem; }
-.kb-search input { flex: 1; padding: .6rem .8rem; border: 1px solid rgba(0,0,0,.2); border-radius: 8px; }
 @media (prefers-color-scheme: dark) {
   .kb-card { border-color: rgba(255,255,255,.18); }
-  .kb-search input { border-color: rgba(255,255,255,.25); }
 }
 </style>
