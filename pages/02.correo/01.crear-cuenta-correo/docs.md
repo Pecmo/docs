@@ -46,7 +46,7 @@ Necesitas lo siguiente:
 1. Abre tu navegador y entra por la dirección que te enviamos en el correo de bienvenida. Normalmente es una de estas:
 
    - `https://tudominio.com:2083`
-   - `https://tu-servidor:2083`
+   - `https://srvdr.pecmo.com.mx:2083/`
 
    [CONFIRMAR: la dirección exacta de acceso a cPanel que debemos indicar a los clientes]
 
@@ -54,7 +54,7 @@ Necesitas lo siguiente:
 
 3. Si cPanel te muestra una pantalla con secciones, estás dentro. Si no recuerdas tu contraseña, sigue el artículo de acceso a cPanel. [CONFIRMAR: ¿existe ya un artículo de acceso a cPanel / recuperar contraseña de cPanel?]
 
-[Captura: pantalla de inicio de cPanel con el usuario y la contraseña recién escritos]
+![Iniciar sesión en cPanel](01-inicio-cpanel.png)
 
 ## Paso 2: Abre la sección de cuentas de correo
 
