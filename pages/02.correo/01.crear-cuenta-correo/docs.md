@@ -60,15 +60,15 @@ Necesitas lo siguiente:
 
 1. En la pantalla principal de cPanel, busca la sección **Correo electrónico**.
 
-2. Haz clic en **Cuentas de correo electrónico** (en algunos temas aparece como **Cuentas de correo**). [CONFIRMAR: nombre exacto del menú según el tema de cPanel del servidor]
+2. Haz clic en **Cuentas de correo electrónico** (en algunos temas aparece como **Email Accounts**).
 
 3. Se abrirá una página con el listado de tus correos actuales y, arriba o a la izquierda, el botón para crear una cuenta nueva.
 
-[Captura: sección "Correo electrónico" de cPanel con el enlace a Cuentas de correo electrónico resaltado]
+![Ir a Cuentas de Correo](02-seccion-correo.png)
 
 ## Paso 3: Completa el formulario de creación
 
-Pulsa el botón **Crear** (o **Crear una cuenta de correo electrónico**). Se abrirá un formulario con estos campos:
+Pulsa el botón **Crear**. Se abrirá un formulario con estos campos:
 
 ### Dominio
 
@@ -84,21 +84,23 @@ Reglas habituales para este campo:
 - No empieces con un guion.
 - No uses acentos, ñ, espacios ni caracteres como `@`, `/` o `!`.
 
-[CONFIRMAR: las reglas exactas que permite el servidor para el nombre de usuario]
-
 ### Contraseña
 
 Escribe la contraseña dos veces, o pulsa el botón **Generar** para que cPanel proponga una contraseña fuerte y luego cópiala.
 
 **Importante:** guarda la contraseña en un lugar seguro antes de continuar. No la compartas por correo ni por mensajería.
 
-[Captura: campo de contraseña con el medidor de fuerza y el botón para mostrarla]
+![Formulario de creación de cuenta y contraseña](03-formulario-cuenta.png)
 
-### Buzón de almacenamiento (cuota)
+### Opciones avanzadas
+
+Si deseas cambiar el tamaño de buzón por el predeterminado (1 GB), da click en **Edit settings**.
+
+### Espacio de almacenamiento (cuota)
 
 Aquí indicas cuánto espacio puede usar esta cuenta.
 
-- Si eliges **Ilimitado** o **Sin límite**, la cuenta comparte el espacio total del hosting. [CONFIRMAR: ¿el servidor permite cuotas ilimitadas o debemos recomendar un valor concreto?]
+- Si eliges **Ilimitado** o **Sin límite**, la cuenta comparte el espacio total de tu plan de hosting.
 - Si prefieres controlar el espacio, escribe un valor en megabytes, por ejemplo `500` MB.
 
 **Nota:** una cuota muy pequeña puede llenarse rápido si recibes muchos adjuntos. Si dudas, empieza con un valor amplio.
@@ -109,7 +111,7 @@ Si tu versión de cPanel muestra este campo, puedes dejarlo vacío. Por defecto 
 
 ### Opciones adicionales
 
-Si ves casillas como **Enviar credenciales al usuario** o similares, déjalas como estén o desmárcalas si no las necesitas. [CONFIRMAR: las casillas opcionales que muestra tu versión de cPanel]
+La casilla **Enviar credenciales al usuario** está marcada por defecto. Puedes desmarcarla si no la necesitas. 
 
 ## Paso 4: Crea la cuenta
 
@@ -123,13 +125,13 @@ Si ves casillas como **Enviar credenciales al usuario** o similares, déjalas co
 
 4. Si aparece un mensaje de error rojo, anota el texto exacto: te servirá para revisar la sección de problemas comunes más abajo.
 
-[Captura: mensaje verde de confirmación después de crear la cuenta]
+![Confirmación de cuenta creada](04-cuenta-creada.png)
 
 ## Paso 5: Consulta los datos de conexión (IMAP y SMTP)
 
-Antes de despegar de cPanel, anota los datos que necesitarás en tu computadora o celular.
+Antes de salir de cPanel, anota los datos que necesitarás en tu computadora o celular.
 
-1. En la tarjeta de la cuenta recién creada, pulsa **Conectar dispositivos** (en otros temas aparece como **Configurar cliente de correo**). [CONFIRMAR: nombre del botón en tu versión de cPanel]
+1. En la tarjeta de la cuenta recién creada, da click en **Conectar dispositivos** (en otros temas aparece como **Configurar cliente de correo** o **Connect Devices**).
 
 2. Se abrirá un cuadro con las instrucciones y los datos del servidor. Los datos típicos son:
 
@@ -142,30 +144,28 @@ Antes de despegar de cPanel, anota los datos que necesitarás en tu computadora 
 | Usuario | La dirección completa, `ventas@tudominio.com` |
 | Contraseña | La que acabas de crear |
 
-[CONFIRMAR: el hostname real del servidor de correo y los puertos que soporta el servidor]
-
 **Consejo:** en el usuario, escribe siempre la dirección completa con `@tudominio.com`. Muchos errores de configuración vienen de poner solo `ventas`.
 
-## Paso 6: Prueba tu correo desde el webmail
+## Paso 6: Prueba tu correo desde Webmail
 
-Para comprobar que todo quedó bien, entra al webmail:
+Para comprobar que todo quedó bien, entra al Webmail:
 
-1. En la tarjeta de la cuenta, pulsa **Acceder al Webmail** o **Revisar correo**. [CONFIRMAR: nombre del botón del webmail y qué webmail está activo, Roundcube / Horde]
+1. En la tarjeta de la cuenta, pulsa **Acceder al Webmail** o **Check Email**. Luego da click en **Open** debajo del logo de Roundcube.
 
 2. Se abrirá una pestaña nueva con el webmail de tu correo.
 
 3. Deberías ver tu bandeja de entrada vacía y tu dirección en la esquina superior.
 
+![Acceder a Roundcube](05-roundcube.png)
+
 4. Envíate una prueba a ti mismo:
 
-   - Pulsa **Redactar**.
+   - Pulsa **Redactar** o **Compose**.
    - En **Para**, escribe tu dirección `ventas@tudominio.com`.
    - Pon un asunto como `Prueba de correo` y un mensaje breve.
-   - Pulsa **Enviar**.
+   - Pulsa **Enviar** o **Send**.
 
 5. Revisa tu bandeja de entrada. El mensaje debería llegar en segundos.
-
-[Captura: bandeja de entrada del webmail mostrando el correo de prueba recibido]
 
 ## Comprobación final
 
@@ -221,8 +221,8 @@ Ya tienes tu cuenta de correo funcionando. Ahora puedes:
 
 **Artículos relacionados**
 
-- [Entrar a tu correo desde el Webmail](/documentacion/correo/acceder-por-webmail)
-- [Configurar tu correo en Outlook (Windows)](/documentacion/correo/configurar-correo-outlook)
-- [Configurar tu correo en Android](/documentacion/correo/configurar-correo-android)
+- [Entrar a tu correo desde el Webmail](/docs/correo/acceder-por-webmail)
+- [Configurar tu correo en Outlook (Windows)](/docs/correo/configurar-correo-outlook)
+- [Configurar tu correo en Android](/docs/correo/configurar-correo-android)
 
 **Palabras clave:** crear correo cPanel, cuenta de correo, email hosting, crear email con mi dominio, configurar correo del hosting
