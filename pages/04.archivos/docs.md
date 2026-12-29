@@ -1,16 +1,10 @@
 ---
 title: 'Archivos'
+template: pecmo-category
 published: true
 visible: true
 metadata:
-  description: 'Guías para subir y administrar los archivos de tu sitio en el hosting.'
+  description: 'Aprende a subir, organizar y administrar los archivos de tu sitio web desde cPanel y FTP.'
 ---
 
-Cómo subir, organizar y liberar espacio en los archivos de tu sitio.
-
-- [Subir archivos con el Administrador de archivos](subir-archivos-administrador-archivos)
-- [Crear y administrar cuentas FTP](crear-cuentas-ftp)
-- [Subir tu sitio web con FileZilla (FTP)](subir-archivos-ftp-filezilla)
-- [Comprimir y descomprimir archivos](comprimir-descomprimir-archivos)
-- [Entender y cambiar permisos de archivos](permisos-de-archivos)
-- [Revisar y liberar espacio en disco](espacio-en-disco)
+Aprende a subir, descargar, organizar y administrar los archivos de tu sitio web utilizando el Administrador de archivos de cPanel o un cliente FTP. Encuentra también guías sobre permisos, almacenamiento y gestión de archivos comprimidos.
