@@ -22,8 +22,8 @@ El tiempo de activación de un servicio depende de la confirmación del pago y d
 
 | Forma de pago | Activación habitual |
 | --- | --- |
-| Tarjeta de crédito o débito y PayPal | Automática, una vez confirmado el pago. |
-| Transferencia interbancaria, depósito en ventanilla o pago en tiendas OXXO y 7-Eleven | Dentro de las 24 horas siguientes a la confirmación del pago. |
+| Tarjeta de crédito o débito | Automática, una vez confirmado el pago. |
+| Transferencia interbancaria, depósito en ventanilla o pago en tiendas OXXO | Dentro de las 24 horas siguientes a la confirmación del pago. |
 
 Los tiempos indicados corresponden a pedidos que no requieren verificaciones o configuraciones adicionales. La confirmación del pago puede variar según el método utilizado.
 

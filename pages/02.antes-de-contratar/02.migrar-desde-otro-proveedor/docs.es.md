@@ -41,7 +41,7 @@ Espera hasta comprobar que el sitio, las bases de datos y el correo funcionan co
 
 ## Artículos relacionados
 
-- [Contratar o transferir únicamente un dominio](/antes-de-contratar/puedo-transferir-o-contratar-un-dominio-unicamente)
+- [Contratar o transferir únicamente un dominio](/antes-de-contratar/contratar-o-transferir-dominio)
 - [Apuntar tu dominio a los DNS de Pecmo](/dominios/apuntar-dominio-a-dns)
 - [Crear y descargar copias de seguridad](/seguridad/copias-de-seguridad)
 - [Abrir un ticket de soporte](/preguntas-frecuentes/crear-ticket-soporte)

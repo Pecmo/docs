@@ -44,5 +44,5 @@ Los cambios de DNS pueden tardar en reflejarse en distintas redes, incluso despu
 
 - [Apuntar tu dominio a los DNS de Pecmo](/dominios/apuntar-dominio-a-dns)
 - [Entender la propagación DNS](/dominios/propagacion-dns)
-- [Migrar tu servicio desde otro proveedor](/antes-de-contratar/tengo-servicio-con-otro-proveedor-como-me-cambio-con-ustedes)
+- [Migrar tu servicio desde otro proveedor](/antes-de-contratar/migrar-desde-otro-proveedor)
 

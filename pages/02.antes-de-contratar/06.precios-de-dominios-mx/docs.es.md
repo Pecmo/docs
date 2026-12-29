@@ -32,6 +32,6 @@ Antes de contratar, revisa el importe de registro y renovación mostrado para la
 
 ## Artículos relacionados
 
-- [Contratar o transferir únicamente un dominio](/antes-de-contratar/puedo-transferir-o-contratar-un-dominio-unicamente)
+- [Contratar o transferir únicamente un dominio](/antes-de-contratar/contratar-o-transferir-dominio)
 - [Apuntar tu dominio a los DNS de Pecmo](/dominios/apuntar-dominio-a-dns)
 
