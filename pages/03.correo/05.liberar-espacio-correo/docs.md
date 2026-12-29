@@ -51,5 +51,5 @@ Verifica que el buzón tiene espacio libre y que puedes recibir un nuevo mensaje
 
 ## Artículos relacionados
 
-- [Entrar a tu correo desde Webmail](/docs/correo/acceder-por-webmail)
-- [Diferencias entre IMAP y POP3](/docs/correo/entender-imap-pop3)
+- [Entrar a tu correo desde Webmail](/correo/acceder-por-webmail)
+- [Diferencias entre IMAP y POP3](/correo/entender-imap-pop3)

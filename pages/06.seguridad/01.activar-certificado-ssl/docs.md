@@ -79,8 +79,8 @@ Una vez que HTTPS funcione correctamente, puedes activar la redirección automá
 
 ## Artículos relacionados
 
-- [Diferencias entre SSL y AutoSSL](/docs/seguridad/ssl-y-autossl)
-- [Forzar conexiones HTTPS](/docs/seguridad/forzar-https)
-- [Apuntar tu dominio a los DNS de Pecmo](/docs/dominios/apuntar-dominio-a-dns)
+- [Diferencias entre SSL y AutoSSL](/seguridad/ssl-y-autossl)
+- [Forzar conexiones HTTPS](/seguridad/forzar-https)
+- [Apuntar tu dominio a los DNS de Pecmo](/dominios/apuntar-dominio-a-dns)
 
 **Referencia técnica:** [Documentación oficial](https://docs.cpanel.net/cpanel/security/ssl-tls/).

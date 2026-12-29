@@ -55,5 +55,5 @@ En cPanel, entra a **Cuentas de correo electrónico**, busca tu buzón y pulsa *
 
 ## Artículos relacionados
 
-- [Entrar a tu correo desde Webmail](/docs/correo/acceder-por-webmail)
-- [Consultar y liberar espacio de correo](/docs/correo/liberar-espacio-correo)
+- [Entrar a tu correo desde Webmail](/correo/acceder-por-webmail)
+- [Consultar y liberar espacio de correo](/correo/liberar-espacio-correo)

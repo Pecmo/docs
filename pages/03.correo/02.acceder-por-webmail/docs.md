@@ -51,6 +51,6 @@ Cierra sesión cuando termines si utilizaste un equipo compartido.
 
 ## Artículos relacionados
 
-- [Crear una cuenta de correo](/docs/correo/crear-cuenta-correo)
-- [Cambiar la contraseña de correo](/docs/correo/cambiar-contrasena-correo)
-- [Consultar y liberar espacio de correo](/docs/correo/liberar-espacio-correo)
+- [Crear una cuenta de correo](/correo/crear-cuenta-correo)
+- [Cambiar la contraseña de correo](/correo/cambiar-contrasena-correo)
+- [Consultar y liberar espacio de correo](/correo/liberar-espacio-correo)

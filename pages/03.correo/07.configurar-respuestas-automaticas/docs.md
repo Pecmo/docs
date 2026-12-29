@@ -58,5 +58,5 @@ Para desactivarla antes de su fecha de finalización, vuelve a la herramienta y 
 
 ## Artículos relacionados
 
-- [Entrar a tu correo desde Webmail](/docs/correo/acceder-por-webmail)
-- [Configurar redirecciones de correo](/docs/correo/configurar-redirecciones-correo)
+- [Entrar a tu correo desde Webmail](/correo/acceder-por-webmail)
+- [Configurar redirecciones de correo](/correo/configurar-redirecciones-correo)

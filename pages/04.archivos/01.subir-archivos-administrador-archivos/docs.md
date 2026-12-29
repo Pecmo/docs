@@ -83,8 +83,8 @@ Evita modificar archivos ocultos o del sistema si no sabes para qué sirven.
 
 ## Artículos relacionados
 
-- [Transferir archivos con FTP seguro](/docs/archivos/configurar-ftp)
-- [Comprimir y descomprimir archivos](/docs/archivos/comprimir-descomprimir-archivos)
-- [Consultar el espacio del hosting](/docs/archivos/liberar-espacio-disco)
+- [Transferir archivos con FTP seguro](/archivos/configurar-ftp)
+- [Comprimir y descomprimir archivos](/archivos/comprimir-descomprimir-archivos)
+- [Consultar el espacio del hosting](/archivos/liberar-espacio-disco)
 
 **Referencia:** [Documentación oficial de cPanel](https://docs.cpanel.net/cpanel/files/file-manager/).

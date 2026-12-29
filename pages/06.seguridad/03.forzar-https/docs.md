@@ -65,8 +65,8 @@ Cuando una CDN o proxy también administra redirecciones o el cifrado entre el p
 
 ## Artículos relacionados
 
-- [Instalar un certificado SSL](/docs/seguridad/activar-certificado-ssl)
-- [Entender SSL y AutoSSL](/docs/seguridad/ssl-y-autossl)
-- [Configurar redirecciones en cPanel](/docs/dominios/configurar-redirecciones)
+- [Instalar un certificado SSL](/seguridad/activar-certificado-ssl)
+- [Entender SSL y AutoSSL](/seguridad/ssl-y-autossl)
+- [Configurar redirecciones en cPanel](/dominios/configurar-redirecciones)
 
 **Referencia técnica:** [Documentación oficial](https://docs.cpanel.net/cpanel/domains/redirects/).

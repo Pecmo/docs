@@ -75,7 +75,7 @@ Localiza la regla en el listado de redirecciones actuales. Si necesitas cambiarl
 
 ## Artículos relacionados
 
-- [Apuntar tu dominio a los DNS de Pecmo](/docs/dominios/apuntar-dominio-a-dns)
-- [Crear un subdominio](/docs/dominios/crear-subdominio)
+- [Apuntar tu dominio a los DNS de Pecmo](/dominios/apuntar-dominio-a-dns)
+- [Crear un subdominio](/dominios/crear-subdominio)
 
 **Referencia técnica:** [Documentación oficial](https://docs.cpanel.net/cpanel/domains/redirects/).

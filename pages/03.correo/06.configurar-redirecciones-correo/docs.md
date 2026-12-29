@@ -49,5 +49,5 @@ No reenvíes información confidencial a una dirección externa sin autorizació
 
 ## Artículos relacionados
 
-- [Crear una cuenta de correo](/docs/correo/crear-cuenta-correo)
-- [Configurar respuestas automáticas](/docs/correo/configurar-respuestas-automaticas)
+- [Crear una cuenta de correo](/correo/crear-cuenta-correo)
+- [Configurar respuestas automáticas](/correo/configurar-respuestas-automaticas)

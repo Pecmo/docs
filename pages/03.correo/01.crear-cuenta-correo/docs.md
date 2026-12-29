@@ -42,7 +42,7 @@ Si tu dominio todavía utiliza el correo de otro proveedor, verifica con Pecmo l
 
 También puedes utilizar `https://tudominio.com:2083`, sustituyendo el ejemplo por tu dominio. Esta dirección puede redirigirte al servidor de Pecmo. Si aparece una advertencia de certificado, utiliza directamente el hostname del servidor y no introduzcas tus credenciales mientras persista la advertencia.
 
-Si no recuerdas tus datos, consulta [cómo ingresar a cPanel](/docs/preguntas-frecuentes/acceder-cpanel) o [recuperar tu contraseña](/docs/preguntas-frecuentes/recuperar-contrasena).
+Si no recuerdas tus datos, consulta [cómo ingresar a cPanel](/preguntas-frecuentes/acceder-cpanel) o [recuperar tu contraseña](/preguntas-frecuentes/recuperar-contrasena).
 
 ![Iniciar sesión en cPanel](01-inicio-cpanel.png)
 
@@ -90,7 +90,7 @@ Puedes establecer una cuota personalizada, por ejemplo, 500 MB o 2 GB, siempre q
 
 Si la opción **Ilimitado** (Unlimited) está disponible, significa que no asignas un límite individual al buzón. El correo seguirá sujeto al espacio total de tu servicio de hosting y a los límites aplicables.
 
-**Importante:** asignar una cuota no aumenta el espacio contratado del hosting. Si necesitas más capacidad, consulta [cómo administrar el almacenamiento de correo](/docs/correo/liberar-espacio-correo).
+**Importante:** asignar una cuota no aumenta el espacio contratado del hosting. Si necesitas más capacidad, consulta [cómo administrar el almacenamiento de correo](/correo/liberar-espacio-correo).
 
 ### Opciones adicionales
 
@@ -161,13 +161,13 @@ Esto permite confirmar tanto el envío como la recepción desde un buzón extern
 
 **No puedo crear la cuenta.** Comprueba si la dirección ya existe, el nombre es válido, la contraseña cumple los requisitos o si el plan alcanzó el límite de cuentas. Si necesitas información sobre los límites de tu servicio, consulta a Pecmo.
 
-**No aparece mi dominio en el formulario.** Comprueba que está añadido a tu hosting y preparado para alojar correo. Si el dominio usa DNS externos, revisa la configuración correspondiente. Consulta [cómo agregar un dominio en cPanel](/docs/dominios/agregar-dominio-cpanel).
+**No aparece mi dominio en el formulario.** Comprueba que está añadido a tu hosting y preparado para alojar correo. Si el dominio usa DNS externos, revisa la configuración correspondiente. Consulta [cómo agregar un dominio en cPanel](/dominios/agregar-dominio-cpanel).
 
-**No puedo entrar a Webmail.** Verifica que estás utilizando la dirección de correo completa y su propia contraseña, no la contraseña de cPanel. Si necesitas restablecerla, consulta [cómo cambiar la contraseña del buzón](/docs/correo/cambiar-contrasena-correo).
+**No puedo entrar a Webmail.** Verifica que estás utilizando la dirección de correo completa y su propia contraseña, no la contraseña de cPanel. Si necesitas restablecerla, consulta [cómo cambiar la contraseña del buzón](/correo/cambiar-contrasena-correo).
 
-**No recibo el mensaje de prueba.** Revisa las carpetas Spam y Papelera, comprueba el almacenamiento del buzón y verifica que los registros MX del dominio apuntan al servicio de correo que deseas utilizar. Consulta la [guía de problemas de envío y recepción](/docs/preguntas-frecuentes/problemas-correo).
+**No recibo el mensaje de prueba.** Revisa las carpetas Spam y Papelera, comprueba el almacenamiento del buzón y verifica que los registros MX del dominio apuntan al servicio de correo que deseas utilizar. Consulta la [guía de problemas de envío y recepción](/preguntas-frecuentes/problemas-correo).
 
-**El buzón está lleno.** Consulta [cómo liberar espacio de correo](/docs/correo/liberar-espacio-correo). Si vas a eliminar mensajes, respalda primero los que debas conservar.
+**El buzón está lleno.** Consulta [cómo liberar espacio de correo](/correo/liberar-espacio-correo). Si vas a eliminar mensajes, respalda primero los que debas conservar.
 
 ### Notas importantes
 
@@ -177,12 +177,12 @@ Si cometes un error en el nombre de la dirección, cPanel no permite renombrarla
 
 ## Artículos relacionados
 
-- [Entrar a tu correo desde el Webmail](/docs/correo/acceder-por-webmail)
-- [Configurar tu correo en Outlook clásico para Windows](/docs/correo/configurar-correo-outlook)
-- [Configurar tu correo en el nuevo Outlook](/docs/correo/configurar-correo-nuevo-outlook)
-- [Configurar tu correo en Android](/docs/correo/configurar-correo-android)
-- [Configurar tu correo en iPhone y iPad](/docs/correo/configurar-correo-iphone)
-- [Diferencias entre IMAP y POP3](/docs/correo/entender-imap-pop3)
+- [Entrar a tu correo desde el Webmail](/correo/acceder-por-webmail)
+- [Configurar tu correo en Outlook clásico para Windows](/correo/configurar-correo-outlook)
+- [Configurar tu correo en el nuevo Outlook](/correo/configurar-correo-nuevo-outlook)
+- [Configurar tu correo en Android](/correo/configurar-correo-android)
+- [Configurar tu correo en iPhone y iPad](/correo/configurar-correo-iphone)
+- [Diferencias entre IMAP y POP3](/correo/entender-imap-pop3)
 
 **Referencia técnica:** [Documentación oficial de cPanel sobre creación de cuentas de correo](https://docs.cpanel.net/cpanel/email/create-an-email-account/).
 

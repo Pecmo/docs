@@ -100,7 +100,7 @@ Si el dominio no resuelve correctamente desde distintos resolutores después del
 
 ## Artículos relacionados
 
-- [Apuntar tu dominio a los DNS de Pecmo](/docs/dominios/apuntar-dominio-a-dns)
-- [Entender los registros DNS](/docs/dominios/entender-registros-dns)
+- [Apuntar tu dominio a los DNS de Pecmo](/dominios/apuntar-dominio-a-dns)
+- [Entender los registros DNS](/dominios/entender-registros-dns)
 
 **Referencia técnica:** [Documentación oficial](https://developers.cloudflare.com/dns/manage-dns-records/reference/ttl/).

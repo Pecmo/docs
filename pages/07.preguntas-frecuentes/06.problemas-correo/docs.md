@@ -41,13 +41,13 @@ Si Webmail funciona y Outlook, Gmail u otra aplicación no, revisa la configurac
 | Usuario | Dirección de correo completa |
 | Autenticación SMTP | Activada |
 
-No desactives el cifrado ni ignores advertencias de certificado. Consulta la guía específica de tu dispositivo en la [sección Correo](/docs/correo).
+No desactives el cifrado ni ignores advertencias de certificado. Consulta la guía específica de tu dispositivo en la [sección Correo](/correo).
 
 ## 3. Revisa el almacenamiento
 
 Si el buzón o el hosting están llenos, pueden producirse errores de recepción o envío. Revisa la cuota de la cuenta en cPanel y el espacio disponible del servicio.
 
-Consulta [cómo liberar espacio de correo](/docs/correo/liberar-espacio-correo) antes de eliminar mensajes. Recuerda que las eliminaciones por IMAP se pueden sincronizar con tus otros equipos.
+Consulta [cómo liberar espacio de correo](/correo/liberar-espacio-correo) antes de eliminar mensajes. Recuerda que las eliminaciones por IMAP se pueden sincronizar con tus otros equipos.
 
 ## 4. Si el correo no llega a su destino
 
@@ -62,15 +62,15 @@ Un destinatario o proveedor externo puede aplicar filtros propios, incluso cuand
 
 ## 5. Solicita ayuda si persiste
 
-[Crea un ticket de soporte](/docs/preguntas-frecuentes/crear-ticket-soporte) con la dirección afectada, el nombre de la aplicación, si Webmail funciona, la fecha del incidente y el mensaje exacto de error.
+[Crea un ticket de soporte](/preguntas-frecuentes/crear-ticket-soporte) con la dirección afectada, el nombre de la aplicación, si Webmail funciona, la fecha del incidente y el mensaje exacto de error.
 
 Oculta el contenido privado de los mensajes y nunca incluyas contraseñas ni códigos de acceso.
 
 ## Artículos relacionados
 
-- [Acceder a Webmail](/docs/correo/acceder-por-webmail)
-- [Diferencias entre IMAP y POP3](/docs/correo/entender-imap-pop3)
-- [Cambiar la contraseña de una cuenta de correo](/docs/correo/cambiar-contrasena-correo)
-- [Entender los registros DNS](/docs/dominios/entender-registros-dns)
+- [Acceder a Webmail](/correo/acceder-por-webmail)
+- [Diferencias entre IMAP y POP3](/correo/entender-imap-pop3)
+- [Cambiar la contraseña de una cuenta de correo](/correo/cambiar-contrasena-correo)
+- [Entender los registros DNS](/dominios/entender-registros-dns)
 
 **Referencia:** [Documentación oficial](https://docs.cpanel.net/cpanel/email/email-deliverability-in-cpanel/).

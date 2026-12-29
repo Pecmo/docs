@@ -80,9 +80,9 @@ Los nombres de los menús pueden variar según la versión de iOS o iPadOS.
 
 ## Artículos relacionados
 
-- [Crear una cuenta de correo](/docs/correo/crear-cuenta-correo)
-- [Acceder al Webmail](/docs/correo/acceder-por-webmail)
-- [Diferencias entre IMAP y POP3](/docs/correo/entender-imap-pop3)
-- [Cambiar la contraseña del buzón](/docs/correo/cambiar-contrasena-correo)
+- [Crear una cuenta de correo](/correo/crear-cuenta-correo)
+- [Acceder al Webmail](/correo/acceder-por-webmail)
+- [Diferencias entre IMAP y POP3](/correo/entender-imap-pop3)
+- [Cambiar la contraseña del buzón](/correo/cambiar-contrasena-correo)
 
 **Documentación de la aplicación:** [Guía oficial](https://support.apple.com/es-mx/102619).

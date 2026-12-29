@@ -49,13 +49,13 @@ Si un servicio no aparece o tienes dudas sobre su facturación, renovación o es
 
 ## Si no recuerdas tus datos de acceso
 
-La página de inicio de sesión tiene las opciones **Restablecer contraseña** y **Olvidé mi usuario**. Consulta la [guía de recuperación de contraseña](/docs/preguntas-frecuentes/recuperar-contrasena).
+La página de inicio de sesión tiene las opciones **Restablecer contraseña** y **Olvidé mi usuario**. Consulta la [guía de recuperación de contraseña](/preguntas-frecuentes/recuperar-contrasena).
 
 Si no puedes acceder, solicita asistencia desde los canales publicados en la [página oficial de Pecmo](https://www.pecmo.com.mx/).
 
 ## Artículos relacionados
 
-- [Ingresar a cPanel](/docs/preguntas-frecuentes/acceder-cpanel)
-- [Crear un ticket de soporte](/docs/preguntas-frecuentes/crear-ticket-soporte)
+- [Ingresar a cPanel](/preguntas-frecuentes/acceder-cpanel)
+- [Crear un ticket de soporte](/preguntas-frecuentes/crear-ticket-soporte)
 
 **Referencia:** [Documentación oficial](https://www.pecmo.com.mx/portal/).

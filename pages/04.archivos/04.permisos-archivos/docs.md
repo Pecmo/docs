@@ -78,7 +78,7 @@ Comprueba que tu sitio sigue cargando y que la función que necesitabas reparar 
 
 ## Artículos relacionados
 
-- [Administrador de archivos de cPanel](/docs/archivos/subir-archivos-administrador-archivos)
-- [Transferir archivos por FTP seguro](/docs/archivos/configurar-ftp)
+- [Administrador de archivos de cPanel](/archivos/subir-archivos-administrador-archivos)
+- [Transferir archivos por FTP seguro](/archivos/configurar-ftp)
 
 **Referencia:** [Documentación oficial de cPanel](https://docs.cpanel.net/cpanel/files/file-manager/).

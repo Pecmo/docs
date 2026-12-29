@@ -80,8 +80,8 @@ Una restauración puede sobrescribir archivos o datos actuales. Antes de realiza
 
 ## Artículos relacionados
 
-- [Consultar y liberar espacio en tu hosting](/docs/archivos/liberar-espacio-disco)
-- [Comprimir y descomprimir archivos](/docs/archivos/comprimir-descomprimir-archivos)
-- [Proteger tu cuenta de hosting](/docs/seguridad/proteger-cuenta-hosting)
+- [Consultar y liberar espacio en tu hosting](/archivos/liberar-espacio-disco)
+- [Comprimir y descomprimir archivos](/archivos/comprimir-descomprimir-archivos)
+- [Proteger tu cuenta de hosting](/seguridad/proteger-cuenta-hosting)
 
 **Referencia técnica:** [Documentación oficial](https://docs.cpanel.net/cpanel/files/backup-wizard/).

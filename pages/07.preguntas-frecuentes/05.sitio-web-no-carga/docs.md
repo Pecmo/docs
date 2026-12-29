@@ -37,7 +37,7 @@ Puedes consultar sus servidores DNS:
 nslookup -type=NS tudominio.com
 ```
 
-Si lo delegaste a Pecmo, esperamos que aparezcan `ns1.pecmo.com.mx`, `ns2.pecmo.com.mx` y `ns3.pecmo.com.mx` una vez actualizado el cambio. Consulta la [guía de propagación DNS](/docs/dominios/propagacion-dns) antes de realizar modificaciones adicionales.
+Si lo delegaste a Pecmo, esperamos que aparezcan `ns1.pecmo.com.mx`, `ns2.pecmo.com.mx` y `ns3.pecmo.com.mx` una vez actualizado el cambio. Consulta la [guía de propagación DNS](/dominios/propagacion-dns) antes de realizar modificaciones adicionales.
 
 ## 3. Identifica el mensaje de error
 
@@ -63,14 +63,14 @@ No elimines archivos, cambies permisos a 777 ni restaures una copia sin confirma
 
 ## 5. Solicita ayuda
 
-Si el sitio sigue sin cargar, [crea un ticket de soporte](/docs/preguntas-frecuentes/crear-ticket-soporte) con la URL exacta, el mensaje de error, la hora aproximada en que comenzó y las comprobaciones que ya hiciste.
+Si el sitio sigue sin cargar, [crea un ticket de soporte](/preguntas-frecuentes/crear-ticket-soporte) con la URL exacta, el mensaje de error, la hora aproximada en que comenzó y las comprobaciones que ya hiciste.
 
 Si existe una advertencia de seguridad, no ignores el certificado ni introduzcas credenciales.
 
 ## Artículos relacionados
 
-- [Apuntar un dominio a Pecmo](/docs/dominios/apuntar-dominio-a-dns)
-- [Instalar un certificado SSL](/docs/seguridad/activar-certificado-ssl)
-- [Consultar y liberar espacio del hosting](/docs/archivos/liberar-espacio-disco)
+- [Apuntar un dominio a Pecmo](/dominios/apuntar-dominio-a-dns)
+- [Instalar un certificado SSL](/seguridad/activar-certificado-ssl)
+- [Consultar y liberar espacio del hosting](/archivos/liberar-espacio-disco)
 
 **Referencia:** [Documentación oficial](https://docs.cpanel.net/cpanel/the-cpanel-interface/getting-started-in-cpanel/).

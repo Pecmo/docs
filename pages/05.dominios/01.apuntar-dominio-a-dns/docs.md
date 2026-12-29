@@ -84,8 +84,8 @@ La actualización puede tardar desde minutos hasta 24–48 horas o más, según 
 
 ## Artículos relacionados
 
-- [Entender los registros DNS](/docs/dominios/entender-registros-dns)
-- [Entender la propagación DNS](/docs/dominios/propagacion-dns)
-- [Agregar un dominio en cPanel](/docs/dominios/agregar-dominio-cpanel)
+- [Entender los registros DNS](/dominios/entender-registros-dns)
+- [Entender la propagación DNS](/dominios/propagacion-dns)
+- [Agregar un dominio en cPanel](/dominios/agregar-dominio-cpanel)
 
 **Referencia técnica:** [Documentación oficial](https://docs.aws.amazon.com/es_es/Route53/latest/DeveloperGuide/migrate-dns-domain-in-use.html).

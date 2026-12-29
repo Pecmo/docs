@@ -51,7 +51,7 @@ Confirma la creación.
 
 ## Paso 3: Configura los DNS
 
-Si quieres utilizar la administración DNS de Pecmo, sigue la guía para [apuntar el dominio a nuestros DNS](/docs/dominios/apuntar-dominio-a-dns).
+Si quieres utilizar la administración DNS de Pecmo, sigue la guía para [apuntar el dominio a nuestros DNS](/dominios/apuntar-dominio-a-dns).
 
 Si el dominio conserva DNS externos, solicita a Pecmo las direcciones y registros que necesita y configúralos con el proveedor autoritativo. No olvides conservar los registros de correo y servicios que seguirán funcionando fuera del hosting.
 
@@ -76,8 +76,8 @@ Pecmo ofrece certificados SSL como servicio y algunas cuentas cuentan con AutoSS
 
 ## Artículos relacionados
 
-- [Apuntar tu dominio a DNS](/docs/dominios/apuntar-dominio-a-dns)
-- [Subir archivos con el Administrador de archivos](/docs/archivos/subir-archivos-administrador-archivos)
-- [Crear un subdominio](/docs/dominios/crear-subdominio)
+- [Apuntar tu dominio a DNS](/dominios/apuntar-dominio-a-dns)
+- [Subir archivos con el Administrador de archivos](/archivos/subir-archivos-administrador-archivos)
+- [Crear un subdominio](/dominios/crear-subdominio)
 
 **Referencia técnica:** [Documentación oficial](https://docs.cpanel.net/cpanel/domains/domains/create-a-new-domain/134/).

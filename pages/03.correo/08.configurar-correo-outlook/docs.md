@@ -18,7 +18,7 @@ metadata:
 
 ## Resumen
 
-Outlook clásico te permite enviar y recibir tus mensajes de Pecmo desde Windows. Esta guía corresponde a la aplicación que tiene la pestaña **Archivo** en la parte superior. Si no la ves, consulta [Nuevo Outlook](/docs/correo/configurar-correo-nuevo-outlook).
+Outlook clásico te permite enviar y recibir tus mensajes de Pecmo desde Windows. Esta guía corresponde a la aplicación que tiene la pestaña **Archivo** en la parte superior. Si no la ves, consulta [Nuevo Outlook](/correo/configurar-correo-nuevo-outlook).
 
 Antes de comenzar, verifica que el buzón ya existe y que puedes entrar a Webmail con su contraseña.
 
@@ -75,9 +75,9 @@ Comprueba que SMTP requiere autenticación y utiliza las mismas credenciales que
 
 ## Artículos relacionados
 
-- [Crear una cuenta de correo](/docs/correo/crear-cuenta-correo)
-- [Acceder al Webmail](/docs/correo/acceder-por-webmail)
-- [Diferencias entre IMAP y POP3](/docs/correo/entender-imap-pop3)
-- [Cambiar la contraseña del buzón](/docs/correo/cambiar-contrasena-correo)
+- [Crear una cuenta de correo](/correo/crear-cuenta-correo)
+- [Acceder al Webmail](/correo/acceder-por-webmail)
+- [Diferencias entre IMAP y POP3](/correo/entender-imap-pop3)
+- [Cambiar la contraseña del buzón](/correo/cambiar-contrasena-correo)
 
 **Documentación de la aplicación:** [Guía oficial](https://support.microsoft.com/es-es/outlook/getstarted/add-an-email-account-to-outlook-for-windows).

@@ -42,7 +42,7 @@ Si no aparece la opción, no tienes acceso al correo de contacto o el proceso no
 
 Si tienes acceso administrativo a cPanel, puedes asignar una nueva contraseña al buzón desde **Cuentas de correo electrónico > Administrar**. No necesitas eliminar la cuenta.
 
-Sigue la [guía para cambiar la contraseña de correo](/docs/correo/cambiar-contrasena-correo) y después actualízala en todos los dispositivos que utilicen esa cuenta.
+Sigue la [guía para cambiar la contraseña de correo](/correo/cambiar-contrasena-correo) y después actualízala en todos los dispositivos que utilicen esa cuenta.
 
 ## Perdí el acceso a mi autenticador
 
@@ -54,8 +54,8 @@ No envíes contraseñas actuales, códigos temporales, claves privadas o informa
 
 ## Artículos relacionados
 
-- [Ingresar al portal de clientes](/docs/preguntas-frecuentes/acceder-portal-clientes)
-- [Crear un ticket de soporte](/docs/preguntas-frecuentes/crear-ticket-soporte)
-- [Proteger tu cuenta de hosting](/docs/seguridad/proteger-cuenta-hosting)
+- [Ingresar al portal de clientes](/preguntas-frecuentes/acceder-portal-clientes)
+- [Crear un ticket de soporte](/preguntas-frecuentes/crear-ticket-soporte)
+- [Proteger tu cuenta de hosting](/seguridad/proteger-cuenta-hosting)
 
 **Referencia:** [Documentación oficial](https://docs.cpanel.net/knowledge-base/security/how-to-reset-a-cpanel-account-password/).

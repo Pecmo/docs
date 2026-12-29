@@ -65,8 +65,8 @@ Nunca incluyas contraseñas, claves privadas, códigos de autenticación ni dato
 
 ## Artículos relacionados
 
-- [Ingresar al portal de clientes](/docs/preguntas-frecuentes/acceder-portal-clientes)
-- [¿Por qué no puedo acceder a mi sitio web?](/docs/preguntas-frecuentes/sitio-web-no-carga)
-- [¿Por qué no puedo enviar o recibir correos?](/docs/preguntas-frecuentes/problemas-correo)
+- [Ingresar al portal de clientes](/preguntas-frecuentes/acceder-portal-clientes)
+- [¿Por qué no puedo acceder a mi sitio web?](/preguntas-frecuentes/sitio-web-no-carga)
+- [¿Por qué no puedo enviar o recibir correos?](/preguntas-frecuentes/problemas-correo)
 
 **Referencia:** [Documentación oficial](https://www.pecmo.com.mx/portal/).

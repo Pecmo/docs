@@ -70,8 +70,8 @@ Si tu cuenta tiene AutoSSL habilitado, comprueba su estado. Si no cuentas con un
 
 ## Artículos relacionados
 
-- [Entender los registros DNS](/docs/dominios/entender-registros-dns)
-- [Agregar un dominio en cPanel](/docs/dominios/agregar-dominio-cpanel)
-- [Subir archivos con el Administrador de archivos](/docs/archivos/subir-archivos-administrador-archivos)
+- [Entender los registros DNS](/dominios/entender-registros-dns)
+- [Agregar un dominio en cPanel](/dominios/agregar-dominio-cpanel)
+- [Subir archivos con el Administrador de archivos](/archivos/subir-archivos-administrador-archivos)
 
 **Referencia técnica:** [Documentación oficial](https://docs.cpanel.net/cpanel/domains/domains/create-a-new-domain/134/).

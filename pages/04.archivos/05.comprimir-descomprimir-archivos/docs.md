@@ -76,7 +76,7 @@ Un ZIP de los archivos del sitio **no es necesariamente un respaldo completo del
 
 ## Artículos relacionados
 
-- [Subir archivos con el Administrador de archivos](/docs/archivos/subir-archivos-administrador-archivos)
-- [Consultar el espacio de almacenamiento](/docs/archivos/liberar-espacio-disco)
+- [Subir archivos con el Administrador de archivos](/archivos/subir-archivos-administrador-archivos)
+- [Consultar el espacio de almacenamiento](/archivos/liberar-espacio-disco)
 
 **Referencia:** [Documentación oficial de cPanel](https://docs.cpanel.net/cpanel/files/file-manager/).

@@ -86,8 +86,8 @@ Una cuenta FTP restringida puede mostrar directamente la carpeta del sitio como 
 
 ## Artículos relacionados
 
-- [Subir archivos con el Administrador de archivos](/docs/archivos/subir-archivos-administrador-archivos)
-- [Transferir archivos mediante SFTP](/docs/archivos/configurar-sftp)
-- [Administrar permisos de archivos](/docs/archivos/permisos-archivos)
+- [Subir archivos con el Administrador de archivos](/archivos/subir-archivos-administrador-archivos)
+- [Transferir archivos mediante SFTP](/archivos/configurar-sftp)
+- [Administrar permisos de archivos](/archivos/permisos-archivos)
 
 **Referencia:** [Documentación oficial de cPanel](https://docs.cpanel.net/cpanel/files/ftp-accounts/).

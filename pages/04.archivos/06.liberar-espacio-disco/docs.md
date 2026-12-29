@@ -50,7 +50,7 @@ Empieza por aquello que hayas generado tú y puedas identificar:
 - Descarga respaldos o ZIP antiguos a un destino privado y verifica su integridad antes de quitar la copia del servidor.
 - Elimina archivos de prueba, instalaciones duplicadas o instaladores que ya no utilices, tras comprobar que no forman parte de un sitio activo.
 - Revisa la papelera del Administrador de archivos y elimina definitivamente solo lo que ya no necesites.
-- Utiliza la guía de [limpieza de buzones de correo](/docs/correo/liberar-espacio-correo) para gestionar mensajes y adjuntos.
+- Utiliza la guía de [limpieza de buzones de correo](/correo/liberar-espacio-correo) para gestionar mensajes y adjuntos.
 
 Si tu sitio acumula archivos de caché o registros propios de una aplicación, utiliza las herramientas de limpieza de esa aplicación o consulta a su administrador.
 
@@ -64,8 +64,8 @@ Si tu cuenta se encuentra constantemente cerca de su límite, contacta a Pecmo p
 
 ## Artículos relacionados
 
-- [Subir archivos con el Administrador de archivos](/docs/archivos/subir-archivos-administrador-archivos)
-- [Comprimir y descomprimir archivos](/docs/archivos/comprimir-descomprimir-archivos)
-- [Consultar y liberar espacio de una cuenta de correo](/docs/correo/liberar-espacio-correo)
+- [Subir archivos con el Administrador de archivos](/archivos/subir-archivos-administrador-archivos)
+- [Comprimir y descomprimir archivos](/archivos/comprimir-descomprimir-archivos)
+- [Consultar y liberar espacio de una cuenta de correo](/correo/liberar-espacio-correo)
 
 **Referencia:** [Documentación oficial de cPanel](https://docs.cpanel.net/cpanel/files/disk-usage/).

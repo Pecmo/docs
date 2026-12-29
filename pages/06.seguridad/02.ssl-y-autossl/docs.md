@@ -73,8 +73,8 @@ Entra al [Portal de Clientes de Pecmo](https://www.pecmo.com.mx/portal/) o [crea
 
 ## Artículos relacionados
 
-- [Instalar y activar un certificado SSL](/docs/seguridad/activar-certificado-ssl)
-- [Forzar conexiones HTTPS](/docs/seguridad/forzar-https)
-- [Diferencias entre IMAP y POP3](/docs/correo/entender-imap-pop3)
+- [Instalar y activar un certificado SSL](/seguridad/activar-certificado-ssl)
+- [Forzar conexiones HTTPS](/seguridad/forzar-https)
+- [Diferencias entre IMAP y POP3](/correo/entender-imap-pop3)
 
 **Referencia técnica:** [Documentación oficial](https://docs.cpanel.net/cpanel/security/ssl-tls-status/).

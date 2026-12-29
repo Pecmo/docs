@@ -84,7 +84,7 @@ Si el cambio está en caché, espera a que expire su TTL y consulta de nuevo. Ve
 
 ## Artículos relacionados
 
-- [Apuntar tu dominio a los DNS de Pecmo](/docs/dominios/apuntar-dominio-a-dns)
-- [Entender la propagación DNS](/docs/dominios/propagacion-dns)
+- [Apuntar tu dominio a los DNS de Pecmo](/dominios/apuntar-dominio-a-dns)
+- [Entender la propagación DNS](/dominios/propagacion-dns)
 
 **Referencia técnica:** [Documentación oficial](https://docs.cpanel.net/cpanel/domains/zone-editor/).

@@ -72,8 +72,8 @@ Sube o descarga los archivos necesarios y revisa que la cola de transferencias t
 
 ## Artículos relacionados
 
-- [Subir archivos con el Administrador de archivos](/docs/archivos/subir-archivos-administrador-archivos)
-- [Transferir archivos por FTP seguro](/docs/archivos/configurar-ftp)
-- [Administrar permisos de archivos](/docs/archivos/permisos-archivos)
+- [Subir archivos con el Administrador de archivos](/archivos/subir-archivos-administrador-archivos)
+- [Transferir archivos por FTP seguro](/archivos/configurar-ftp)
+- [Administrar permisos de archivos](/archivos/permisos-archivos)
 
 **Referencia:** [Documentación oficial de cPanel](https://docs.cpanel.net/knowledge-base/ftp/how-to-configure-your-sftp-client/).

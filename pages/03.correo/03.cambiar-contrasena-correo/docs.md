@@ -49,5 +49,5 @@ Si una aplicación sigue intentando entrar con la contraseña antigua, detén es
 
 ## Artículos relacionados
 
-- [Entrar a tu correo desde Webmail](/docs/correo/acceder-por-webmail)
-- [Crear una cuenta de correo](/docs/correo/crear-cuenta-correo)
+- [Entrar a tu correo desde Webmail](/correo/acceder-por-webmail)
+- [Crear una cuenta de correo](/correo/crear-cuenta-correo)

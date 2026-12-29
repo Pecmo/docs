@@ -18,7 +18,7 @@ metadata:
 
 ## Resumen
 
-El nuevo Outlook para Windows tiene un diseño distinto de Outlook clásico. Si tu aplicación tiene una pestaña **Archivo**, utiliza la [guía de Outlook clásico](/docs/correo/configurar-correo-outlook).
+El nuevo Outlook para Windows tiene un diseño distinto de Outlook clásico. Si tu aplicación tiene una pestaña **Archivo**, utiliza la [guía de Outlook clásico](/correo/configurar-correo-outlook).
 
 Comprueba antes que tu dirección y contraseña funcionan en Webmail. No necesitas contratar un servicio de correo de Microsoft para utilizar el buzón de Pecmo mediante IMAP.
 
@@ -51,7 +51,7 @@ Si la detección automática no funciona, busca la opción de configuración ava
 
 Si un campo permite un puerto por separado, introdúcelo en ese campo. Si solicita el nombre de usuario de IMAP o SMTP, usa tu dirección completa. Escribe la contraseña del buzón cuando se solicite.
 
-Si la versión instalada no muestra una opción manual o no logra conectarse, no cambies a un tipo de cuenta incorrecto. Puedes utilizar [Outlook clásico](/docs/correo/configurar-correo-outlook) o [Thunderbird](/docs/correo/configurar-correo-thunderbird).
+Si la versión instalada no muestra una opción manual o no logra conectarse, no cambies a un tipo de cuenta incorrecto. Puedes utilizar [Outlook clásico](/correo/configurar-correo-outlook) o [Thunderbird](/correo/configurar-correo-thunderbird).
 
 ## Paso 3: Revisa los avisos del asistente
 
@@ -74,9 +74,9 @@ Termina el asistente y espera a que aparezca la bandeja de entrada.
 
 ## Artículos relacionados
 
-- [Crear una cuenta de correo](/docs/correo/crear-cuenta-correo)
-- [Acceder al Webmail](/docs/correo/acceder-por-webmail)
-- [Diferencias entre IMAP y POP3](/docs/correo/entender-imap-pop3)
-- [Cambiar la contraseña del buzón](/docs/correo/cambiar-contrasena-correo)
+- [Crear una cuenta de correo](/correo/crear-cuenta-correo)
+- [Acceder al Webmail](/correo/acceder-por-webmail)
+- [Diferencias entre IMAP y POP3](/correo/entender-imap-pop3)
+- [Cambiar la contraseña del buzón](/correo/cambiar-contrasena-correo)
 
 **Documentación de la aplicación:** [Guía oficial](https://support.microsoft.com/es-es/outlook/getstarted/add-an-email-account-to-outlook-for-windows) · [Información sobre la sincronización en la nube](https://support.microsoft.com/es-es/outlook/getstarted/sync-your-account-in-outlook-to-the-microsoft-cloud).

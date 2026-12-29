@@ -42,12 +42,12 @@ Las credenciales de cPanel pueden ser diferentes de las del Portal de Clientes y
 
 Verifica que usas el puerto 2083 y que el nombre del servidor está escrito correctamente. Si aparece una advertencia de certificado, no introduzcas tu contraseña.
 
-Si el panel no abre, prueba desde otra red de confianza o comprueba que el puerto no esté bloqueado por tu red local. Si tu contraseña no funciona o has perdido el segundo factor, evita repetir intentos indefinidamente y consulta [cómo recuperar tu acceso](/docs/preguntas-frecuentes/recuperar-contrasena).
+Si el panel no abre, prueba desde otra red de confianza o comprueba que el puerto no esté bloqueado por tu red local. Si tu contraseña no funciona o has perdido el segundo factor, evita repetir intentos indefinidamente y consulta [cómo recuperar tu acceso](/preguntas-frecuentes/recuperar-contrasena).
 
 ## Artículos relacionados
 
-- [Entrar a Webmail](/docs/correo/acceder-por-webmail)
-- [Ingresar al portal de clientes](/docs/preguntas-frecuentes/acceder-portal-clientes)
-- [Activar la autenticación de dos factores](/docs/seguridad/autenticacion-dos-factores-cpanel)
+- [Entrar a Webmail](/correo/acceder-por-webmail)
+- [Ingresar al portal de clientes](/preguntas-frecuentes/acceder-portal-clientes)
+- [Activar la autenticación de dos factores](/seguridad/autenticacion-dos-factores-cpanel)
 
 **Referencia:** [Documentación oficial](https://docs.cpanel.net/cpanel/the-cpanel-interface/getting-started-in-cpanel/).

@@ -30,7 +30,7 @@ Nunca envíes contraseñas, códigos 2FA ni claves privadas por correo o mensaje
 
 ## 2. Activa la autenticación adicional
 
-Si está disponible en tu servicio, configura [la autenticación de dos factores en cPanel](/docs/seguridad/autenticacion-dos-factores-cpanel). Activa MFA también en las demás aplicaciones que permitan hacerlo.
+Si está disponible en tu servicio, configura [la autenticación de dos factores en cPanel](/seguridad/autenticacion-dos-factores-cpanel). Activa MFA también en las demás aplicaciones que permitan hacerlo.
 
 Mantén actualizado el correo de recuperación de tus cuentas y conserva un método seguro para recuperar el acceso.
 
@@ -62,7 +62,7 @@ Protege tu sitio web con un certificado SSL válido y verifica su vencimiento.
 
 Descarga copias de seguridad antes de cambios importantes y con una frecuencia acorde a tu sitio. Guarda versiones fuera del servidor en almacenamiento privado.
 
-Consulta la [guía de copias de seguridad](/docs/seguridad/copias-de-seguridad) y comprueba periódicamente que puedes recuperar tus datos.
+Consulta la [guía de copias de seguridad](/seguridad/copias-de-seguridad) y comprueba periódicamente que puedes recuperar tus datos.
 
 ## 7. Reconoce mensajes sospechosos
 
@@ -80,9 +80,9 @@ En lugar de seguir un enlace inesperado, abre directamente el [Portal de Cliente
 
 ## Artículos relacionados
 
-- [Instalar un certificado SSL](/docs/seguridad/activar-certificado-ssl)
-- [Crear copias de seguridad](/docs/seguridad/copias-de-seguridad)
-- [Activar la autenticación de dos factores](/docs/seguridad/autenticacion-dos-factores-cpanel)
-- [Administrar permisos de archivos](/docs/archivos/permisos-archivos)
+- [Instalar un certificado SSL](/seguridad/activar-certificado-ssl)
+- [Crear copias de seguridad](/seguridad/copias-de-seguridad)
+- [Activar la autenticación de dos factores](/seguridad/autenticacion-dos-factores-cpanel)
+- [Administrar permisos de archivos](/archivos/permisos-archivos)
 
 **Referencia técnica:** [Documentación oficial](https://www.cisa.gov/secure-our-world).

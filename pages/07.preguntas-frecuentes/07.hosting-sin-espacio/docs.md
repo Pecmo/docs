@@ -42,8 +42,8 @@ Si solo falla un buzón, revisa **Cuentas de correo electrónico** y su cuota as
 
 Empieza por archivos temporales que hayas identificado, instaladores que ya no utilices o copias antiguas que hayas descargado y verificado fuera del servidor.
 
-- Para la web, sigue la [guía de uso del espacio en disco](/docs/archivos/liberar-espacio-disco).
-- Para un buzón, sigue la [guía de limpieza de correo](/docs/correo/liberar-espacio-correo).
+- Para la web, sigue la [guía de uso del espacio en disco](/archivos/liberar-espacio-disco).
+- Para un buzón, sigue la [guía de limpieza de correo](/correo/liberar-espacio-correo).
 - Revisa la papelera antes de vaciarla, porque la eliminación permanente no se puede deshacer fácilmente.
 
 No borres carpetas del sistema, archivos de configuración, bases de datos o grupos completos de mensajes sin conocer su función y conservar una copia si la necesitas.
@@ -60,8 +60,8 @@ Una vez que tengas espacio, verifica el funcionamiento del sitio y realiza prueb
 
 ## Artículos relacionados
 
-- [Consultar y liberar espacio de tu hosting](/docs/archivos/liberar-espacio-disco)
-- [Crear y descargar copias de seguridad](/docs/seguridad/copias-de-seguridad)
-- [Crear un ticket de soporte](/docs/preguntas-frecuentes/crear-ticket-soporte)
+- [Consultar y liberar espacio de tu hosting](/archivos/liberar-espacio-disco)
+- [Crear y descargar copias de seguridad](/seguridad/copias-de-seguridad)
+- [Crear un ticket de soporte](/preguntas-frecuentes/crear-ticket-soporte)
 
 **Referencia:** [Documentación oficial](https://docs.cpanel.net/cpanel/files/disk-usage/).

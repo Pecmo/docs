@@ -68,7 +68,7 @@ Si perdiste tu dispositivo y no puedes entrar, contacta a Pecmo mediante el port
 
 ## Artículos relacionados
 
-- [Proteger tu cuenta de hosting](/docs/seguridad/proteger-cuenta-hosting)
-- [Cambiar la contraseña de una cuenta de correo](/docs/correo/cambiar-contrasena-correo)
+- [Proteger tu cuenta de hosting](/seguridad/proteger-cuenta-hosting)
+- [Cambiar la contraseña de una cuenta de correo](/correo/cambiar-contrasena-correo)
 
 **Referencia técnica:** [Documentación oficial](https://docs.cpanel.net/cpanel/security/two-factor-authentication-for-cpanel/).
