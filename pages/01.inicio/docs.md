@@ -9,4 +9,4 @@ metadata:
 ---
 
 
-Encuentra guías paso a paso para configurar y administrar tu servicio de hosting.
+Todo lo que necesitas saber para aprovechar tus servicios. Consulta guías, tutoriales y respuestas a las preguntas más frecuentes sobre hosting, correo electrónico, dominios y seguridad.
