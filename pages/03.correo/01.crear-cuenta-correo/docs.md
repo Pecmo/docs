@@ -1,228 +1,188 @@
 ---
 title: 'Crear tu primera cuenta de correo en cPanel'
+menu: 'Crear una cuenta de correo'
 slug: crear-cuenta-correo
 published: true
 visible: true
 date: '2025-01-15'
-# Ajusta la fecha de publicación a la real al momento de publicar
-
 taxonomy:
   category:
+    - docs
     - Correo
   tag:
     - cPanel
     - correo
     - principiantes
     - cuentas-de-correo
-
 metadata:
-  description: 'Aprende a crear una cuenta de correo en cPanel paso a paso: elige dominio, usuario, contraseña y cuota, y deja tu correo listo para usarse.'
-
-# Campos opcionales de navegación en Grav (descoméntalos si tu tema los usa)
-# menu: 'Crear una cuenta de correo'
-# order_by: ''
-# order_dir: ''
+  description: 'Aprende a crear una cuenta de correo con tu dominio en cPanel, asignar su contraseña y cuota de almacenamiento, y probarla desde Webmail.'
 ---
 
 ## Resumen
 
-En este artículo vas a crear una cuenta de correo con tu dominio desde cPanel. Al terminar tendrás una dirección como `ventas@tudominio.com` lista para recibir y enviar correos, y podrás leerlos desde tu navegador o configurarlos en tu computadora o celular.
+Con el servicio de hosting de Pecmo puedes crear direcciones de correo personalizadas con tu dominio, por ejemplo, `ventas@tudominio.com`, `info@tudominio.com` o `soporte@tudominio.com`.
 
-El proceso toma unos 5 minutos si ya tienes a la mano tu dominio y una contraseña segura.
+En esta guía aprenderás a crear una cuenta desde cPanel, asignarle una contraseña y espacio de almacenamiento, y comprobar que funciona desde Webmail. El proceso suele tomar unos minutos.
 
 ## Antes de empezar
 
-Necesitas lo siguiente:
+Necesitas:
 
-- Tus datos de acceso a **cPanel** (usuario y contraseña).
-- El **dominio** o **dominio principal** ya configurado en tu hosting.
-- Una idea clara del nombre de la cuenta: por ejemplo `info`, `ventas`, `soporte` o tu nombre.
-- Una **contraseña segura** de al menos 12 caracteres, con mayúsculas, minúsculas, números y símbolos.
+- Los datos de acceso a tu cuenta de cPanel.
+- Un dominio configurado en tu servicio de hosting, preparado para recibir correo en Pecmo.
+- Un nombre para la cuenta de correo y espacio disponible en tu plan.
 
-**Consejo:** evita usar acentos, la letra ñ o espacios en el nombre de usuario y en la contraseña.
+Si tu dominio todavía utiliza el correo de otro proveedor, verifica con Pecmo los registros DNS y la configuración de entrega antes de migrarlo. Crear un buzón no modifica automáticamente la ubicación donde se reciben los mensajes de todo el dominio.
 
 ## Paso 1: Entra a cPanel
 
-1. Abre tu navegador y entra por la dirección que te enviamos en el correo de bienvenida. Normalmente es una de estas:
+1. Abre [https://srvdr.pecmo.com.mx:2083](https://srvdr.pecmo.com.mx:2083) desde tu navegador.
+2. Escribe el usuario y la contraseña de tu cuenta de cPanel.
+3. Pulsa **Iniciar sesión**.
 
-   - `https://tudominio.com:2083`
-   - `https://srvdr.pecmo.com.mx:2083/`
+También puedes utilizar `https://tudominio.com:2083`, sustituyendo el ejemplo por tu dominio. Esta dirección puede redirigirte al servidor de Pecmo. Si aparece una advertencia de certificado, utiliza directamente el hostname del servidor y no introduzcas tus credenciales mientras persista la advertencia.
 
-   [CONFIRMAR: la dirección exacta de acceso a cPanel que debemos indicar a los clientes]
-
-2. Escribe tu usuario y contraseña de cPanel y pulsa **Iniciar sesión**.
-
-3. Si cPanel te muestra una pantalla con secciones, estás dentro. Si no recuerdas tu contraseña, sigue el artículo de acceso a cPanel. [CONFIRMAR: ¿existe ya un artículo de acceso a cPanel / recuperar contraseña de cPanel?]
+Si no recuerdas tus datos, consulta [cómo ingresar a cPanel](/docs/preguntas-frecuentes/acceder-cpanel) o [recuperar tu contraseña](/docs/preguntas-frecuentes/recuperar-contrasena).
 
 ![Iniciar sesión en cPanel](01-inicio-cpanel.png)
 
-## Paso 2: Abre la sección de cuentas de correo
+## Paso 2: Abre la sección Cuentas de correo electrónico
 
-1. En la pantalla principal de cPanel, busca la sección **Correo electrónico**.
-
-2. Haz clic en **Cuentas de correo electrónico** (en algunos temas aparece como **Email Accounts**).
-
-3. Se abrirá una página con el listado de tus correos actuales y, arriba o a la izquierda, el botón para crear una cuenta nueva.
+1. En la pantalla principal de cPanel, localiza la sección **Correo electrónico**.
+2. Abre **Cuentas de correo electrónico** (Email Accounts).
+3. En el listado de tus cuentas, pulsa **Crear** (Create).
 
 ![Ir a Cuentas de Correo](02-seccion-correo.png)
 
-## Paso 3: Completa el formulario de creación
+## Paso 3: Configura tu cuenta de correo
 
-Pulsa el botón **Crear**. Se abrirá un formulario con estos campos:
+Completa los siguientes campos del formulario.
 
 ### Dominio
 
-Elige el dominio al que pertenecerá la cuenta. Si solo tienes un dominio en el hosting, aparecerá seleccionado.
+Selecciona el dominio al que pertenecerá la cuenta. Si únicamente tienes un dominio, cPanel puede seleccionarlo automáticamente sin mostrar el campo.
 
 ### Nombre de usuario
 
-Escribe la parte que va antes de la `@`. Por ejemplo, si escribes `ventas` y tu dominio es `tudominio.com`, la dirección sería `ventas@tudominio.com`.
+Escribe la parte de la dirección que irá antes de la arroba (`@`).
 
-Reglas habituales para este campo:
+Por ejemplo, si escribes `ventas` y eliges `tudominio.com`, tu nueva dirección será:
 
-- Solo minúsculas, números, puntos, guiones y guiones bajos.
-- No empieces con un guion.
-- No uses acentos, ñ, espacios ni caracteres como `@`, `/` o `!`.
+`ventas@tudominio.com`
+
+Utiliza un nombre sencillo, con letras sin acentos, números o caracteres como puntos, guiones y guiones bajos, según lo permita cPanel. Evita espacios y no ingreses la dirección completa en el campo de nombre de usuario si el dominio se selecciona por separado.
 
 ### Contraseña
 
-Escribe la contraseña dos veces, o pulsa el botón **Generar** para que cPanel proponga una contraseña fuerte y luego cópiala.
+Selecciona la opción para establecer una contraseña ahora y asigna una contraseña única, larga y segura.
 
-**Importante:** guarda la contraseña en un lugar seguro antes de continuar. No la compartas por correo ni por mensajería.
+También puedes utilizar el botón **Generar** (Generate) de cPanel y guardar la contraseña resultante en un gestor de contraseñas. Asegúrate de que cumple los requisitos de seguridad de la interfaz.
+
+No reutilices tu contraseña de cPanel ni compartas las credenciales por correo o mensajería.
 
 ![Formulario de creación de cuenta y contraseña](03-formulario-cuenta.png)
 
-### Opciones avanzadas
-
-Si deseas cambiar el tamaño de buzón por el predeterminado (1 GB), da click en **Edit settings**.
-
 ### Espacio de almacenamiento (cuota)
 
-Aquí indicas cuánto espacio puede usar esta cuenta.
+Por defecto, las cuentas de correo de Pecmo cuentan con una cuota de **1 GB**. Si necesitas ajustarla, pulsa **Editar configuración** (Edit Settings) en las opciones avanzadas.
 
-- Si eliges **Ilimitado** o **Sin límite**, la cuenta comparte el espacio total de tu plan de hosting.
-- Si prefieres controlar el espacio, escribe un valor en megabytes, por ejemplo `500` MB.
+Puedes establecer una cuota personalizada, por ejemplo, 500 MB o 2 GB, siempre que tu plan y la capacidad disponible lo permitan.
 
-**Nota:** una cuota muy pequeña puede llenarse rápido si recibes muchos adjuntos. Si dudas, empieza con un valor amplio.
+Si la opción **Ilimitado** (Unlimited) está disponible, significa que no asignas un límite individual al buzón. El correo seguirá sujeto al espacio total de tu servicio de hosting y a los límites aplicables.
 
-### Directorio (opcional)
-
-Si tu versión de cPanel muestra este campo, puedes dejarlo vacío. Por defecto se crea una carpeta propia para la cuenta y no necesitas cambiar nada.
+**Importante:** asignar una cuota no aumenta el espacio contratado del hosting. Si necesitas más capacidad, consulta [cómo administrar el almacenamiento de correo](/docs/correo/liberar-espacio-correo).
 
 ### Opciones adicionales
 
-La casilla **Enviar credenciales al usuario** está marcada por defecto. Puedes desmarcarla si no la necesitas. 
+Si aparece la casilla para enviar un correo de bienvenida con instrucciones de configuración del cliente de correo, puedes mantenerla marcada o desactivarla según lo necesites. Ese mensaje proporciona instrucciones de conexión; no es necesario enviar la contraseña del buzón por correo.
 
 ## Paso 4: Crea la cuenta
 
-1. Revisa que el dominio, el nombre de usuario y la contraseña estén correctos.
-
-2. Pulsa el botón **Crear**.
-
-3. Espera el mensaje de confirmación. Debe indicar que la cuenta se creó correctamente y mostrar la dirección completa, por ejemplo:
-
-   `ventas@tudominio.com`
-
-4. Si aparece un mensaje de error rojo, anota el texto exacto: te servirá para revisar la sección de problemas comunes más abajo.
+1. Revisa el dominio, el nombre de usuario, la contraseña y la cuota.
+2. Pulsa **Crear** (Create).
+3. Comprueba que cPanel muestra una confirmación de creación.
+4. Localiza la nueva dirección en el listado de cuentas de correo electrónico.
 
 ![Confirmación de cuenta creada](04-cuenta-creada.png)
 
-## Paso 5: Consulta los datos de conexión (IMAP y SMTP)
+Si aparece un error, anota el mensaje exacto y revisa la sección de solución de problemas.
 
-Antes de salir de cPanel, anota los datos que necesitarás en tu computadora o celular.
+## Paso 5: Consulta los datos de conexión
 
-1. En la tarjeta de la cuenta recién creada, da click en **Conectar dispositivos** (en otros temas aparece como **Configurar cliente de correo** o **Connect Devices**).
+Si quieres configurar el correo en Outlook, Gmail o Apple Mail, pulsa **Conectar dispositivos** (Connect Devices) junto a tu nueva cuenta para consultar las opciones disponibles.
 
-2. Se abrirá un cuadro con las instrucciones y los datos del servidor. Los datos típicos son:
+En Pecmo recomendamos utilizar los siguientes datos de conexión segura:
 
-| Ajuste | Valor habitual |
+| Ajuste | Valor |
 |---|---|
-| Servidor de entrada (IMAP) | `mail.tudominio.com` |
-| Puerto IMAP | `993` con SSL/TLS |
-| Servidor de salida (SMTP) | `mail.tudominio.com` |
-| Puerto SMTP | `465` con SSL/TLS (o `587` con STARTTLS) |
-| Usuario | La dirección completa, `ventas@tudominio.com` |
-| Contraseña | La que acabas de crear |
+| Servidor de entrada (IMAP) | `srvdr.pecmo.com.mx` |
+| Puerto IMAP | 993 — SSL/TLS |
+| Servidor alternativo de entrada (POP3) | `srvdr.pecmo.com.mx` |
+| Puerto POP3 | 995 — SSL/TLS |
+| Servidor de salida (SMTP) | `srvdr.pecmo.com.mx` |
+| Puerto SMTP | 465 — SSL/TLS |
+| Puerto SMTP alternativo | 587 — STARTTLS |
+| Autenticación SMTP | Activada |
+| Nombre de usuario | Tu dirección completa, por ejemplo, `ventas@tudominio.com` |
+| Contraseña | La contraseña del buzón |
 
-**Consejo:** en el usuario, escribe siempre la dirección completa con `@tudominio.com`. Muchos errores de configuración vienen de poner solo `ventas`.
+Recomendamos **IMAP** para sincronizar tus mensajes en varios dispositivos.
+
+**Importante:** aunque tu dirección sea `ventas@tudominio.com`, el hostname de los servidores de entrada y salida debe ser `srvdr.pecmo.com.mx` como opción recomendada. Si prefieres utilizar `mail.tudominio.com`, comprueba que el servicio de correo presente un certificado válido para ese nombre. No desactives la validación de certificados.
 
 ## Paso 6: Prueba tu correo desde Webmail
 
-Para comprobar que todo quedó bien, entra al Webmail:
-
-1. En la tarjeta de la cuenta, pulsa **Acceder al Webmail** o **Check Email**. Luego da click en **Open** debajo del logo de Roundcube.
-
-2. Se abrirá una pestaña nueva con el webmail de tu correo.
-
-3. Deberías ver tu bandeja de entrada vacía y tu dirección en la esquina superior.
+1. En el listado de cuentas de cPanel, pulsa **Acceder al correo electrónico** (Check Email) junto a tu dirección.
+2. Si aparece la pantalla de Webmail, pulsa **Open** (Abrir) debajo del nombre de Roundcube.
+3. Confirma que puedes acceder a la bandeja de entrada.
 
 ![Acceder a Roundcube](05-roundcube.png)
 
-4. Envíate una prueba a ti mismo:
+También puedes abrir [https://srvdr.pecmo.com.mx:2096](https://srvdr.pecmo.com.mx:2096) e iniciar sesión utilizando la dirección completa y la contraseña de tu cuenta de correo.
 
-   - Pulsa **Redactar** o **Compose**.
-   - En **Para**, escribe tu dirección `ventas@tudominio.com`.
-   - Pon un asunto como `Prueba de correo` y un mensaje breve.
-   - Pulsa **Enviar** o **Send**.
+Para comprobar el funcionamiento:
 
-5. Revisa tu bandeja de entrada. El mensaje debería llegar en segundos.
+1. Pulsa **Redactar** (Compose).
+2. Envía un mensaje de prueba a otra dirección que controles.
+3. Comprueba que el mensaje llega a esa dirección.
+4. Responde al mensaje y verifica que la respuesta aparece en tu bandeja de entrada.
+
+Esto permite confirmar tanto el envío como la recepción desde un buzón externo.
 
 ## Comprobación final
 
-Marca cada punto antes de pasar a la configuración en tu equipo:
-
-- [ ] La cuenta aparece en el listado de **Cuentas de correo electrónico** de cPanel.
-- [ ] La dirección es exactamente la que querías, con el dominio correcto.
-- [ ] Puedes entrar al webmail con esa dirección y su contraseña.
-- [ ] Recibiste el correo de prueba que te enviaste.
-- [ ] Tienes anotados el servidor IMAP, el servidor SMTP y los puertos.
-
-Si todo está marcado, tu cuenta ya funciona. Ahora puedes configurarla en tu computadora o en tu celular.
-
-## Notas y advertencias
-
-**Nota:** puedes crear varias cuentas para tu negocio, por ejemplo `info@`, `ventas@` y `soporte@`. Cada una tendrá su propia contraseña y cuota.
-
-**Nota:** el nombre de usuario no se puede cambiar después. Si te equivocaste, elimina la cuenta y crea otra con el nombre correcto.
-
-**Advertencia:** eliminar una cuenta de correo borra todos sus mensajes. Antes de eliminar, descarga lo que necesites conservar.
-
-**Advertencia:** no uses la misma contraseña de cPanel en las cuentas de correo. Si una se filtra, las demás siguen protegidas.
-
-**Advertencia:** si tu plan tiene un límite de espacio, crear muchas cuentas con cuota ilimitada puede llenar el disco del hosting y afectar tu sitio web.
+- [ ] La nueva cuenta aparece en cPanel.
+- [ ] El dominio y la dirección son correctos.
+- [ ] Puedes iniciar sesión en Webmail con tu correo y contraseña.
+- [ ] Puedes enviar y recibir mensajes.
+- [ ] Conoces los datos seguros de conexión IMAP y SMTP.
 
 ## Solución de problemas comunes
 
-**No puedo crear la cuenta y aparece un error.**
-Revisa el texto del mensaje. Los casos más frecuentes:
+**No puedo crear la cuenta.** Comprueba si la dirección ya existe, el nombre es válido, la contraseña cumple los requisitos o si el plan alcanzó el límite de cuentas. Si necesitas información sobre los límites de tu servicio, consulta a Pecmo.
 
-- *El nombre de usuario ya existe*: alguien ya tiene esa dirección. Prueba con un nombre distinto.
-- *Nombre de usuario no válido*: tiene acentos, ñ, espacios o un guion al inicio. Corrígelo y vuelve a intentar.
-- *Límite de cuentas alcanzado*: tu plan no permite más cuentas. [CONFIRMAR: cuántas cuentas de correo incluye cada plan]
+**No aparece mi dominio en el formulario.** Comprueba que está añadido a tu hosting y preparado para alojar correo. Si el dominio usa DNS externos, revisa la configuración correspondiente. Consulta [cómo agregar un dominio en cPanel](/docs/dominios/agregar-dominio-cpanel).
 
-**El correo de prueba no llega a mi bandeja.**
-Espera un minuto y pulsa **Actualizar** en el webmail. Revisa también la carpeta de **Correo no deseado** o **Spam**. Si envías desde fuera del hosting, puede tardar unos minutos por los filtros antipropaganda.
+**No puedo entrar a Webmail.** Verifica que estás utilizando la dirección de correo completa y su propia contraseña, no la contraseña de cPanel. Si necesitas restablecerla, consulta [cómo cambiar la contraseña del buzón](/docs/correo/cambiar-contrasena-correo).
 
-**No puedo entrar al webmail con mi contraseña.** 
-Comprueba que estás escribiendo la contraseña de la cuenta de correo, no la de cPanel. Si no la recuerdas, en la tarjeta de la cuenta pulsa **Administrar** y luego **Cambiar contraseña**. [CONFIRMAR: ruta exacta para cambiar la contraseña de una cuenta en tu cPanel]
+**No recibo el mensaje de prueba.** Revisa las carpetas Spam y Papelera, comprueba el almacenamiento del buzón y verifica que los registros MX del dominio apuntan al servicio de correo que deseas utilizar. Consulta la [guía de problemas de envío y recepción](/docs/preguntas-frecuentes/problemas-correo).
 
-**Un mensaje dice que el buzón está lleno.**
-La cuenta alcanzó su cuota. Vacía la papelera, borra mensajes con adjuntos grandes o aumenta la cuota desde cPanel.
+**El buzón está lleno.** Consulta [cómo liberar espacio de correo](/docs/correo/liberar-espacio-correo). Si vas a eliminar mensajes, respalda primero los que debas conservar.
 
-**No veo mi dominio en el campo Dominio.**
-El dominio todavía no está configurado correctamente en tu plan. Revisa el artículo de cómo apuntar tu dominio a los DNS del hosting.
+### Notas importantes
 
-## Siguientes pasos
+Puedes crear cuentas adicionales para diferentes departamentos o personas, hasta los límites de tu plan. Cada cuenta tiene su propia contraseña y cuota.
 
-Ya tienes tu cuenta de correo funcionando. Ahora puedes:
+Si cometes un error en el nombre de la dirección, cPanel no permite renombrarla directamente. Puedes crear otra cuenta o configurar una redirección. No elimines la cuenta original hasta haber respaldado sus mensajes y confirmado que ya no la necesitas.
 
-- Leer tus correos desde cualquier computadora sin configurar nada, con el webmail.
-- Configurar tu cuenta en tu equipo o celular para trabajar más cómodo.
-
-**Artículos relacionados**
+## Artículos relacionados
 
 - [Entrar a tu correo desde el Webmail](/docs/correo/acceder-por-webmail)
-- [Configurar tu correo en Outlook (Windows)](/docs/correo/configurar-correo-outlook)
+- [Configurar tu correo en Outlook clásico para Windows](/docs/correo/configurar-correo-outlook)
+- [Configurar tu correo en el nuevo Outlook](/docs/correo/configurar-correo-nuevo-outlook)
 - [Configurar tu correo en Android](/docs/correo/configurar-correo-android)
+- [Configurar tu correo en iPhone y iPad](/docs/correo/configurar-correo-iphone)
+- [Diferencias entre IMAP y POP3](/docs/correo/entender-imap-pop3)
 
-**Palabras clave:** crear correo cPanel, cuenta de correo, email hosting, crear email con mi dominio, configurar correo del hosting
+**Referencia técnica:** [Documentación oficial de cPanel sobre creación de cuentas de correo](https://docs.cpanel.net/cpanel/email/create-an-email-account/).
+
