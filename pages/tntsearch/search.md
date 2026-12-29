@@ -1,5 +1,5 @@
 ---
-title: 'Buscar en Pecmo Docs'
+title: 'Pecmo Docs'
 published: true
 visible: false
 routable: true
