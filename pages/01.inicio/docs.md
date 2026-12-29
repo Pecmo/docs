@@ -8,4 +8,5 @@ metadata:
   description: 'Guías paso a paso de tu hosting: crear correos, subir archivos, configurar dominios y proteger tu sitio.'
 ---
 
+
 Encuentra guías paso a paso para configurar y administrar tu servicio de hosting.
